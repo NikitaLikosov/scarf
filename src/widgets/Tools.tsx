@@ -10,13 +10,13 @@ import ChoiseColors from "./ChoiseColors"
 
 const Tools:FC = () => {
   return (
-    <Card className="p-6 lg:w-80">
-      <h2 className="mb-6 text-xl font-semibold">Инструменты</h2>
-      <UploadImage/>
-      <ColorPicker />
-      <Download />
-      <ChoiseColors/>
-      <Help />
+    <Card className="lg:w-80 h-screen sticky p-6 top-0 overflow-y-auto">
+        <h2 className="mb-6 text-xl font-semibold">Инструменты</h2>
+        <UploadImage/>
+        <ColorPicker />
+        <Download />
+        <ChoiseColors/>
+        <Help />
     </Card>
   )
 }
